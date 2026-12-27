@@ -61,6 +61,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${garamond.variable} ${lato.variable}`} suppressHydrationWarning>
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8835527015028352"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="flex flex-col min-h-screen" suppressHydrationWarning>
         <AppShell>
           <main className="flex-1">{children}</main>
